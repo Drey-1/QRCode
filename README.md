@@ -31,6 +31,6 @@ This is a solution to the [QR code component challenge on Frontend Mentor](https
 - Flexbox
 - Mobile-first workflow
 
-## Acknowledgments
+## Highlights
 
 The most important part of my process in this project was organizing the HTML structure first, keeping the layout clean and easy to style. I also followed a mobile-first approach, which helped me maintain a simple and consistent design across different screen sizes. Using CSS variables for the color palette made the styling more readable and easier to adjust, while focusing on spacing, alignment, and typography ensured that the component stayed close to the original Frontend Mentor design. Overall, this workflow made the development smoother and helped me reinforce my fundamentals in HTML and CSS.
