@@ -9,7 +9,7 @@ This is a solution to the [QR code component challenge on Frontend Mentor](https
   - [Links](#links)
 - [My process](#my-process)
   - [Built with](#built-with)
-- [Acknowledgments](#acknowledgments)
+- [Acknowledgments](#highlights)
 
 ## Overview
 
